@@ -1,15 +1,16 @@
 ## Welcome to the installROSTX2 wiki!  
 
-# installROSTX2 NVIDIA Jetson 
-* TX2にロボットオペレーティングシステム（ROS）をインストールする
+# installROSTX2 NVIDIA Jetson   
 
-これらのスクリプトは、NVIDIA Jetson TX2開発キットにRobot Operating System（ROS）をインストールします。
+* TX2にロボットオペレーティングシステム（ROS）をインストールする  
 
-L4T 28.2（JetPack 3.2）
+これらのスクリプトは、NVIDIA Jetson TX2開発キットにRobot Operating System（ROS）をインストールします。  
 
-以前のバージョンのリリースまたはタグを参照してください。
+L4T 28.2（JetPack 3.2）  
 
-このスクリプトはROS KineticのUbuntu ARMインストールに基づいています：
+以前のバージョンのリリースまたはタグを参照してください。  
+
+このスクリプトはROS KineticのUbuntu ARMインストールに基づいています：  
 ```
 　　http://wiki.ros.org/kinetic/Installation/Ubuntu
 ```
@@ -21,19 +22,22 @@ ROSのARMビルドのメンテナは:
 
 ### installROS.sh
 
-使用法：./installROS.sh [[-pパッケージ] | [-h]]
- -p | --package <packagename>インストールするROSパッケージ
-                               複数の使用を許可
-                               最初のパッケージは基本パッケージでなければなりません。次のいずれか：
-                                 ローズ - キネティック - ローズベース
-                                 ros-kinetic-desktop
-                                 ros-kinetic-desktop-full
- 
+Usage:
+```
+ ./installROS.sh  [[-p package] | [-h]]
+ -p | --package <packagename>  ROS package to install
+                               Multiple Usage allowed
+                               The first package should be a base package. One of the following:
+                                 ros-kinetic-ros-base
+                                 ros-kinetic-desktop
+                                 ros-kinetic-desktop-full
+```
 パッケージが指定されていない場合、デフォルトはros-kinetic-ros-baseです。
 
 使用例：
-
+```
 $ ./installROS.sh -p ros-kinetic-desktop -p ros-kinetic-rgbd-launch
+```
 
 このスクリプトは、ベースラインのROS環境をインストールします。いくつかのタスクがあります：
 
@@ -55,7 +59,7 @@ $ ./setupCatkinWorkspace.sh [optionalWorkspaceName]
 このスクリプトは、いくつかのROS環境変数も設定します。  
 詳細については、スクリプトを参照してください。
 
-リリースノート  
+## リリースノート  
 2018年4月  
 * L4T 28.2  
 2017年11月  
