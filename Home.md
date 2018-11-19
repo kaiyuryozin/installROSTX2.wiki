@@ -1,9 +1,7 @@
-Welcome to the installROSTX2 wiki!  
+## Welcome to the installROSTX2 wiki!  
 
-
-
-installROSTX2
-NVIDIA Jetson TX2にロボットオペレーティングシステム（ROS）をインストールする
+# installROSTX2 NVIDIA Jetson 
+* TX2にロボットオペレーティングシステム（ROS）をインストールする
 
 これらのスクリプトは、NVIDIA Jetson TX2開発キットにRobot Operating System（ROS）をインストールします。
 
