@@ -39,13 +39,24 @@ Usage:
 $ ./installROS.sh -p ros-kinetic-desktop -p ros-kinetic-rgbd-launch
 ```
 
-このスクリプトは、ベースラインのROS環境をインストールします。いくつかのタスクがあります：
+このスクリプトは、ベースラインのROS環境をインストールします。  
 
-リポジトリをユニバース、マルチワールド、および制限付きで有効にする
-ROSソースリストを追加する
-必要なキーを設定します。
-指定されたROSパッケージをロードします。指定されていない場合、デフォルトはros-kinetic-base-rosになります
-rosdepを初期化する
+いくつかのタスクがあります：
+```
+Enable repositories universe, multiverse, and restricted
+Adds the ROS sources list
+Sets the needed keys
+Loads specified ROS packages, defaults to ros-kinetic-base-ros if none specified
+Initializes rosdep
+```
+```
+　　リポジトリをユニバース、マルチワールド、および制限付きで有効にする
+　　ROSソースリストを追加する
+　　必要なキーを設定します。
+　　指定されたROSパッケージをロードします。指定されていない場合、デフォルトはros-kinetic-base-rosになります
+　　rosdepを初期化する
+```
+
 このファイルを編集して、アプリケーション用のROSパッケージを追加することができます。
 
 ### setupCatkinWorkspace.sh　
